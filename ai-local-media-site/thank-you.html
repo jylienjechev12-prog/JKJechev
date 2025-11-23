@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Благодарим за заявката | AI Local Media</title>
+    <meta name="description" content="Благодарим за вашата заявка! Скоро ще се свържем с вас.">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        body {
+            background: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .thank-you-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 500px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #222;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        a.button {
+            padding: 12px 25px;
+            background: #0056ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+            a.button:hover {
+                background: #003ec2;
+            }
+
+        /* Езикови версии */
+        .lang-en {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="thank-you-box">
+
+        <h1>
+            <span class="lang-bg">Благодарим за заявката!</span>
+            <span class="lang-en">Thank You!</span>
+        </h1>
+
+        <p>
+            <span class="lang-bg">Получихме вашето съобщение и скоро ще се свържем с вас.</span>
+            <span class="lang-en">We received your message and will contact you soon.</span>
+        </p>
+
+        <a class="button" href="index.html">
+            <span class="lang-bg">Обратно към началото</span>
+            <span class="lang-en">Back to Home</span>
+        </a>
+
+        <div class="lang-switcher" style="margin-top:20px;">
+            <button onclick="setLanguage('bg')">BG</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

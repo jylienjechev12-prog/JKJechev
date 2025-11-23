@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакт – AI видеа за бизнес | AI Local Media</title>
+    <meta name="description" content="Свържи се с AI Local Media за AI видеа за твоя локален бизнес. Поръчай демо видео само като изпратиш снимка." />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <style>
+        /* Buttons design */
+        .contact-options {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .contact-btn {
+            display: block;
+            padding: 0.9rem 1.2rem;
+            background: rgba(56, 189, 248, 0.15);
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 0.7rem;
+            font-size: 1rem;
+            transition: 0.25s;
+        }
+
+            .contact-btn:hover {
+                background: rgba(56, 189, 248, 0.35);
+                transform: translateX(5px);
+            }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <span>AI</span> Local Media
+            </div>
+
+            <nav class="nav-links">
+                <a href="index.html"><span class="lang-bg">Начало</span><span class="lang-en">Home</span></a>
+                <a href="services.html"><span class="lang-bg">Услуги</span><span class="lang-en">Services</span></a>
+                <a href="how-it-works.html"><span class="lang-bg">Как работи</span><span class="lang-en">How it works</span></a>
+                <a href="portfolio.html"><span class="lang-bg">Портфолио</span><span class="lang-en">Portfolio</span></a>
+                <a href="about.html"><span class="lang-bg">За нас</span><span class="lang-en">About</span></a>
+                <a href="contact.html" class="active"><span class="lang-bg">Контакт</span><span class="lang-en">Contact</span></a>
+
+                <div class="lang-switcher">
+                    <button id="btn-lang-bg" onclick="setLanguage('bg')">BG</button>
+                    <button id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <section>
+            <div class="container contact-wrapper">
+
+                <!-- LEFT SIDE: QUICK CONTACT OPTIONS -->
+                <div>
+                    <h1 class="section-title">
+                        <span class="lang-bg">Свържи се с мен</span>
+                        <span class="lang-en">Contact Me</span>
+                    </h1>
+
+                    <p class="section-subtitle">
+                        <span class="lang-bg">
+                            Избери предпочитан начин за връзка. Пиши ми за оферта, информация или изпрати снимки за демо видео.
+                        </span>
+                        <span class="lang-en">
+                            Choose how you want to contact me. Send photos, request info, or ask anything you need.
+                        </span>
+                    </p>
+
+                    <div class="contact-options">
+
+                        <a href="mailto:jylienjechev1.2@gmail.com" class="contact-btn">
+                            📩 Email: jylienjechev1.2@gmail.com
+                        </a>
+
+                        <a href="viber://chat?number=0882658057" class="contact-btn">
+                            💬 Viber: 0882658057
+                        </a>
+
+                        <a href="https://wa.me/359882658057" class="contact-btn">
+                            📱 WhatsApp: 0882658057
+                        </a>
+
+                        <a href="tel:0882658057" class="contact-btn">
+                            📞 Обади се: 0882658057
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE CLEANED CARD -->
+                <div class="card">
+                    <h2>
+                        <span class="lang-bg">Директен контакт</span>
+                        <span class="lang-en">Direct Contact</span>
+                    </h2>
+
+                    <p style="margin-top: 0.5rem;">
+                        <strong>📞 Телефон:</strong><br>
+                        <a href="tel:0882658057" style="color:#38bdf8;">0882658057</a>
+                    </p>
+
+                    <p style="margin-top: 1rem;">
+                        <strong>📩 Email:</strong><br>
+                        <a href="mailto:jylienjechev1.2@gmail.com" style="color:#38bdf8;">jylienjechev1.2@gmail.com</a>
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>
+                © 2025 AI Local Media –
+                <span class="lang-bg">AI видеа за локален бизнес</span>
+                <span class="lang-en">AI videos for local businesses</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

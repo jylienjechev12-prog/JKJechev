@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | AI Local Media</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        // Проверка дали е логнат
+        if (localStorage.getItem("loggedIn") !== "true") {
+            window.location.href = "login.html";
+        }
+    </script>
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+        <h1>Админ Панел</h1>
+
+        <div class="stats-box">
+
+            <div class="stat">
+                <h2>12</h2>
+                <p>Общо заявки</p>
+            </div>
+
+            <div class="stat">
+                <h2>4</h2>
+                <p>Тази седмица</p>
+            </div>
+
+            <div class="stat">
+                <h2>3</h2>
+                <p>Изчакващи</p>
+            </div>
+
+        </div>
+
+        <button id="logoutBtn" class="btn-primary">Изход</button>
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
